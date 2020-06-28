@@ -1,7 +1,7 @@
 ## Documentation
 
-Arial for headings
-Times New Roman for paragraph text
+* Arial for headings
+* Times New Roman for paragraph text
 
 ## Color Scheme
 
