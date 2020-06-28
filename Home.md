@@ -1,1 +1,1 @@
-Welcome to the Smart-Booking-App wiki!
+Team 1
