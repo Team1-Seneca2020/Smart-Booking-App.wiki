@@ -8,7 +8,9 @@
 Main page for user interaction. Includes the following features:
 
 •	Intuitive search bar with auto-fill
+
 •	Broad categories for general searching (Food, Beauty, Etc.)
+
 •	Automatically generated specific categories based on time of day and user’s previous bookings.
 
 ## 3.1.2   Search – Listings
@@ -19,6 +21,7 @@ Main page for user interaction. Includes the following features:
 Search results based on current location and historical data for easy selection of nearby services.
 
 •	Search results for businesses with available bookings based on the user’s current location
+
 •	Search results for businesses based on user’s frequently traveled locations
 
 
@@ -34,6 +37,7 @@ Search results based on current location and historical data for easy selection 
 Automatically generated scheduling suggestions to save the user time and frustration.
 
 •	Search results for businesses with available bookings based on the user’s current location
+
 •	Search results for businesses based on user’s frequently traveled locations
 
 
@@ -60,7 +64,11 @@ Automatically generated scheduling suggestions to save the user time and frustra
 Manual entry for custom scheduling, in case no automatic suggestion is appropriate for the user.
 
 •	Easy, intuitive date and time selection
-•	Dates with available timeslots are highlighted for convenience
+
+•	Dates with available time-slots are highlighted for convenience
+
+
+
 An opportunity to learn – if certain types of bookings are continually being manually scheduled, the application could use that data to adjust the automatic time slot suggestions for a better fit
 
 
@@ -119,6 +127,7 @@ For services that have the option for pick up/take-out, delivery, pre-orders or 
 Order confirmation screen
 
 •	Clearly and unambiguous lays out the time slot and procedure
+
 •	Schedules appointment in client’s and business’ calendar; notifies business of new booking
 
 ## 3.1.6   Notifications
@@ -126,8 +135,10 @@ Order confirmation screen
 Direct and automatic reminders sent to user’s phone as text messages
 
 •	Reminder the day, the week, etc., before depending on the user’s set preferences
+
 •	Notification sent the day of with booking time slot information, estimate travel time based on the user’s likely location
-•	Timing of notification is based on the user’s proximity to booking location, estimated travel time based on preferred transportation style and user’s past behavior (ex. Reminder is sent 5 minutes ahead of the time they need to leave for a user who has often been on time, reminders are sent earlier to latecomers and those who frequently make last-minute cancelations)
+
+•	Timing of notification is based on the user’s proximity to booking location, estimated travel time based on preferred transportation style and user’s past behavior (ex. Reminder is sent 5 minutes ahead of the time they need to leave for a user who has often been on time, reminders are sent earlier to latecomers and those who frequently make last-minute cancellations)
 
 ## 3.2.1   View/Cancel Bookings
 
@@ -136,7 +147,9 @@ Direct and automatic reminders sent to user’s phone as text messages
 From the calendar icon, the user can see all their bookings. From this screen they can cancel or reschedule as well.
 
 •	Weekly format, for easy viewing of upcoming appointments
+
 •	Dates with bookings are highlighted for user’s convenience
+
 •	Back claret  (< ) to quickly return to search results if user was checking to see their previous bookings
 
 ## 3.2.2   Booking Details
@@ -147,6 +160,7 @@ From the calendar icon, the user can see all their bookings. From this screen th
 Booking page with time/location details.
 
 •	Clear, concise details of appointment
+
 •	Important notes and instructions listed
 
 
@@ -157,7 +171,9 @@ Booking page with time/location details.
 From the booking details page, if the customer cancels the booking they receive rescheduling suggestions before conformation of their cancellation.
 
 •	Alternative time slots are generated based on the customer’s preferences and the business’ available time slots 
+
 •	Convenient for the customer, can cancel/reschedule in one go
+
 •	Better for businesses, may retain more customers bookings
 
 
